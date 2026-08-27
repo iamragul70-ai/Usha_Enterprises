@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usha Enterprises | Packaged Food Products</title>
+  <meta name="description" content="Usha Enterprises supplies Lotus 10 kg, Master 10 kg, and GrandMaster 10 kg wholesale packs to restaurants, retailers, and distributors." />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">UE</span>
+        <span>
+          <strong>Usha Enterprises</strong>
+          <small>Wholesale food products for business buyers</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#calculator">Get Quote</a>
+    </header>
+
+    <main id="home">
+      <section class="hero section-grid">
+        <article class="hero-copy surface surface-large">
+          <p class="eyebrow">B2B bulk supply for restaurants, retailers, caterers, and distributors</p>
+          <h1>Modern quote tools for dependable wholesale food packs.</h1>
+          <img class="hero-profile" src="assets/images/profile-photo.jpg" alt="Profile photo of Ragul" />
+          <p class="lead">
+            Usha Enterprises helps business buyers secure clear pricing, reliable packaging, and quick response for 10 kg bulk food orders.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#calculator">Build a quotation</a>
+            <a class="button button-light" href="#pricing">See market prices</a>
+          </div>
+          <div class="hero-featured">
+            <span>Main products</span>
+            <strong>Lotus 10 kg</strong>
+            <strong>Master 10 kg</strong>
+            <strong>GrandMaster 10 kg</strong>
+            <strong>5 star 10 kg</strong>
+            <strong>viruksham 10 kg</strong>
+            <p>Reliable bulk food packs designed for wholesale buyers and repeat orders.</p>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-card">
+              <strong>Trade-ready packs</strong>
+              <span>Clear commercial weight and pricing.</span>
+            </div>
+            <div class="stat-card">
+              <strong>Transparent rates</strong>
+              <span>Quick quoting for clients.</span>
+            </div>
+            <div class="stat-card">
+              <strong>Direct contact</strong>
+              <span>Phone, email, and WhatsApp support.</span>
+            </div>
+          </div>
+        </article>
+
+        <aside class="hero-visual surface">
+          <div class="hero-visual-art">
+            <div class="grain grain-a"></div>
+            <div class="grain grain-b"></div>
+            <div class="hero-card hero-card-main">
+              <span class="hero-card-label">Wholesale supply</span>
+              <h2>Dependable food products for business buyers.</h2>
+              <p>Lotus, Master, and GrandMaster 10 kg packs for retailers, restaurants, and distributors.</p>
+            </div>
+            <div class="hero-card hero-card-float">
+              <span>Best fit</span>
+              <ul>
+                <li>Restaurants</li>
+                <li>Wholesalers</li>
+                <li>Caterers</li>
+                <li>Retail chains</li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section-grid info-strip" id="about">
+        <article class="surface">
+          <p class="eyebrow">Why buyers choose us</p>
+          <h2>Usha Enterprises delivers consistent bulk food products and clear pricing.</h2>
+          <p>
+            We serve business buyers who need brand-ready packaging, stable supply, and quick estimate preparation for repeat orders.
+          </p>
+        </article>
+        <article class="surface contact-quick">
+          <p class="eyebrow">Wholesale promise</p>
+          <p class="lead">
+            Our product range is prepared for buyers who want dependable cartons, accurate weighments, and reliable sales support.
+          </p>
+          <div class="founder-highlights">
+            <span>Founder: Ragul</span>
+            <span>Wholesale supplier</span>
+            <span>Fast quotations</span>
+            <span>Focused service</span>
+          </div>
+        </article>
+        <article class="surface founder-card">
+          <p class="eyebrow">Contact directly</p>
+          <h3>Usha Enterprises</h3>
+          <p>Reach the owner for wholesale orders, pricing help, and delivery coordination.</p>
+          <div class="founder-contact-list">
+            <a href="tel:+917010287123">Call: +91 7010287123</a>
+            <a href="mailto:iamragul70@gmail.com">Email: iamragul70@gmail.com</a>
+            <a href="https://wa.me/919894327162" target="_blank" rel="noreferrer">WhatsApp: +91 9894327162</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="catalog" id="catalog">
+        <div class="section-heading">
+          <p class="eyebrow">Product catalog</p>
+          <h2>Core products for business demand.</h2>
+        </div>
+        <div class="catalog-grid" id="productGrid"></div>
+      </section>
+
+      <section class="pricing section-grid" id="pricing">
+        <article class="surface surface-large">
+          <p class="eyebrow">Wholesale reference pricing</p>
+          <h2>Internal trade guide prices for Usha Enterprises products.</h2>
+          <p class="section-copy">
+            Use these reference rates to prepare customer estimates quickly. Confirm final selling rates with the buyer before issuing a formal quote.
+          </p>
+          <div class="price-table-wrap">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Pack size</th>
+                  <th>Reference price</th>
+                  <th>Source</th>
+                </tr>
+              </thead>
+              <tbody id="priceTableBody"></tbody>
+            </table>
+          </div>
+          <p class="price-note" id="priceNote"></p>
+        </article>
+        <article class="surface insights-card">
+          <p class="eyebrow">Commercial insights</p>
+          <div class="insight-list" id="insightList"></div>
+        </article>
+      </section>
+
+      <section class="calculator section-grid" id="calculator">
+        <article class="surface surface-large">
+          <p class="eyebrow">Quotation builder</p>
+          <h2>Prepare a quick client-ready estimate.</h2>
+          <form class="quote-form" id="quoteForm">
+            <label>Client name<input id="clientName" type="text" placeholder="Sri Lakshmi Traders"></label>
+            <label>Product<select id="productSelect"></select></label>
+            <label>Pack size<select id="packSelect"></select></label>
+            <label>Number of bags<input id="bagCount" type="number" min="1" value="10"></label>
+            <label>Margin %<input id="marginPercent" type="number" min="0" value="8"></label>
+          </form>
+          <div class="quote-output">
+            <div class="quote-metric"><span>Base amount</span><strong id="baseAmount">Rs 0</strong></div>
+            <div class="quote-metric"><span>Selling amount</span><strong id="sellAmount">Rs 0</strong></div>
+            <div class="quote-metric"><span>Total weight</span><strong id="totalWeight">0 kg</strong></div>
+          </div>
+          <div class="quote-summary surface inner-surface">
+            <p class="eyebrow">Draft summary</p>
+            <p id="quoteSummary"></p>
+            <button class="button button-dark" type="button" id="copySummary">Copy summary</button>
+          </div>
+        </article>
+        <article class="surface crm-card">
+          <p class="eyebrow">Client handling</p>
+          <h3>Use this page during calls or meetings.</h3>
+          <ul class="crm-list">
+            <li>Compare pack sizes quickly</li>
+            <li>Explain current product guidance</li>
+            <li>Prepare rough quote values in seconds</li>
+            <li>Share a clean, professional impression</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="gallery-section" aria-label="Product gallery">
+        <div class="section-heading">
+          <p class="eyebrow">Product gallery</p>
+          <h2>More product visuals for the website.</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="assets/images/product-1.svg" alt="Packaged product 1">
+          <img src="assets/images/product-2.svg" alt="Packaged product 2">
+          <img src="assets/images/product-3.svg" alt="Packaged product 3">
+        </div>
+      </section>
+
+      <section class="contact section-grid" id="contact">
+        <article class="surface surface-large">
+          <p class="eyebrow">Contact desk</p>
+          <h2>Ready to convert inquiries into business.</h2>
+          <p class="section-copy">
+            Contact Usha Enterprises directly for wholesale orders, bulk pricing, and delivery coordination.
+          </p>
+          <div class="contact-grid">
+            <a class="contact-card" href="tel:+917010287123"><span>Phone</span><strong>+91 7010287123</strong></a>
+            <a class="contact-card" href="mailto:iamragul70@gmail.com"><span>Email</span><strong>iamragul70@gmail.com</strong></a>
+            <a class="contact-card" href="https://wa.me/919894327162" target="_blank" rel="noreferrer"><span>WhatsApp</span><strong>+91 9894327162</strong></a>
+          </div>
+        </article>
+        <article class="surface about-bottom">
+          <p class="eyebrow">Owner details</p>
+          <h3>About me</h3>
+          <p>Usha Enterprises is focused on packaged food products with stable supply, clean branding, and fast response for business buyers.</p>
+          <ul><li>Packaged goods in commercial sizes</li><li>Bulk order support for retail and wholesale</li><li>Clear pricing and delivery coordination</li></ul>
+        </article>
+        <article class="surface accent-panel">
+          <p class="eyebrow">Presentation style</p>
+          <h3>Classic beige tones, sharp typography, and practical B2B utility.</h3>
+          <p>The design stays elegant and neat so your brand feels trusted, established, and easy to work with.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
